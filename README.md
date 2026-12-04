@@ -1,86 +1,76 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Daniel Silva — Junior Computer Engineer — AI, Information Systems &amp; SAP" width="100%"/>
+<img src="assets/profile/banner.svg" alt="Daniel Silva. From programming to agents. Junior computer engineer focused on AI, RAG and agents, based in Aveiro and available for work." width="100%"/>
 
 <br/><br/>
 
-<a href="https://danielsilvaengpt.github.io/portfolio/"><img src="assets/btn-portfolio.svg" alt="Explore Portfolio" height="42"/></a>
+<a href="https://danielsilvaengpt.github.io/portfolio/"><img src="assets/profile/btn-portfolio.svg" alt="Explore the portfolio" height="44"/></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/daniel-silva-eng-pt/"><img src="assets/btn-linkedin.svg" alt="LinkedIn Profile" height="42"/></a>
+<a href="https://www.linkedin.com/in/daniel-silva-eng-pt/"><img src="assets/profile/btn-linkedin.svg" alt="LinkedIn" height="44"/></a>
 &nbsp;
-<a href="mailto:danielsilva.eng.pt@gmail.com"><img src="assets/btn-email.svg" alt="Send Email" height="42"/></a>
+<a href="mailto:danielsilva.eng.pt@gmail.com"><img src="assets/profile/btn-email.svg" alt="Email me" height="44"/></a>
 
 </div>
 
-<br/>
+## About me
 
-## About Me
+I have stuck with programming all along, and now I want to work in artificial intelligence. I hold a BSc in Computer Engineering from ISEC (Information Systems track). During my internship at **Meight** I joined the data team and worked with **hybrid search and embeddings** on `pgvector`, and I keep learning about RAG and AI agents. I also have ERP and process modeling foundations.
 
-I graduated in Computer Engineering from ISEC (Information Systems track), completed four professional internships — including an international Erasmus+ experience in Málaga, Spain — and won the **Medal of Excellence** in Mobile Application Development at **WorldSkills Portugal 2023** (national level).
+Before that, industrial work with CNC machines taught me precision and systematic thinking. In 2027 I want to start a master's focused on AI, and learn embedded systems and Edge AI from the ground up.
 
-My background in industrial environments with CNC machinery instilled a deep discipline for precision and systematic architecture. Today, I channel that rigor into RAG architectures, data pipelines, analytical modeling, business process modeling (**BPMN / OML / ERP foundations**), and robust Python backend engineering. Most recently, I interned as an **AI Engineer at Meight**, working in the data team on Hybrid Search architectures (`pgvector`, dense semantic vectors & sparse BM25 retrieval) and automated customer onboarding systems.
+**Open to roles in** AI and data engineering, information systems and process modeling (ERP / SAP), data analysis and Python backend.
 
-> *“I build systems that connect enterprise data, business processes, and artificial intelligence. From analysis to impact.”*
-
-<br/>
-
-## Career Journey // From Metal to Data
-
-<img src="assets/timeline.svg" alt="Career Timeline: 4 Internships from 2022 to 2026" width="100%"/>
-
-<br/>
-
-## Featured Projects
+## Projects
 
 <div align="center">
 
-<a href="https://github.com/danielsilvaengpt/mise-recipe-agents"><img src="assets/card-mise.svg" alt="Mise — AI Recipe Agents &amp; Group" width="48.5%"/></a>
-<a href="https://github.com/danielsilvaengpt/Business-Process-Modeling"><img src="assets/card-bpm.svg" alt="Business Process Modeling &amp; OML (Optima)" width="48.5%"/></a>
-
-<a href="https://github.com/danielsilvaengpt/An-lise-Dados-Portu-rio"><img src="assets/card-bi.svg" alt="Port of Figueira da Foz BI &amp; Data Mart" width="48.5%"/></a>
-<a href="https://github.com/danielsilvaengpt/skin-disease-classifier"><img src="assets/card-skin.svg" alt="DermoScan AI — Skin Disease Classifier" width="48.5%"/></a>
-
-<a href="https://github.com/danielsilvaengpt/Python-CNC-Modelling-Controller"><img src="assets/card-cnc.svg" alt="CNC 3D Machine Control Software" width="48.5%"/></a>
-<a href="https://github.com/danielsilvaengpt/WaterWise-Calculator"><img src="assets/card-water.svg" alt="WaterWise Calculator (Málaga, Spain)" width="48.5%"/></a>
+<a href="https://github.com/danielsilvaengpt/mise-recipe-agents"><img src="assets/profile/card-mise.svg" alt="Mise: AI recipe agents" width="410"/></a>
+<a href="https://github.com/danielsilvaengpt/Business-Process-Modeling"><img src="assets/profile/card-bpm.svg" alt="Process modeling at Optima" width="410"/></a>
+<a href="https://github.com/danielsilvaengpt/An-lise-Dados-Portu-rio"><img src="assets/profile/card-bi.svg" alt="Port data mart and BI" width="410"/></a>
+<a href="https://github.com/danielsilvaengpt/skin-disease-classifier"><img src="assets/profile/card-skin.svg" alt="DermoScan AI" width="410"/></a>
+<a href="https://github.com/danielsilvaengpt/Python-CNC-Modelling-Controller"><img src="assets/profile/card-cnc.svg" alt="CNC machine control" width="410"/></a>
+<a href="https://github.com/danielsilvaengpt/WaterWise-Calculator"><img src="assets/profile/card-water.svg" alt="WaterWise Calculator" width="410"/></a>
 
 </div>
 
-<br/>
+**Demo and reports:** [DermoScan AI live demo](https://dermoscanai.streamlit.app/) · [Optima process modeling report (PDF)](https://github.com/danielsilvaengpt/Business-Process-Modeling/blob/main/report/EO_Relatorio_Completo_Optima.pdf) · [Port BI dashboards (PDF)](https://github.com/danielsilvaengpt/An-lise-Dados-Portu-rio/blob/main/PowerBI_analise_Imagens_Resultados.pdf)
 
-### Live Demos &amp; Technical Reports:
-- 🔬 **DermoScan AI:** [Live Streamlit Diagnostic Demo ↗](https://dermoscanai.streamlit.app/)
-- 📑 **Business Process Modeling &amp; OML:** [Technical Optima Report (PDF) ↗](https://github.com/danielsilvaengpt/Business-Process-Modeling/blob/main/report/EO_Relatorio_Completo_Optima.pdf)
-- 📊 **Port BI &amp; Data Mart:** [Power BI Dashboards &amp; Analysis (PDF) ↗](https://github.com/danielsilvaengpt/An-lise-Dados-Portu-rio/blob/main/PowerBI_analise_Imagens_Resultados.pdf)
-- 🌐 **Interactive Portfolio:** [danielsilvaengpt.github.io/portfolio ↗](https://danielsilvaengpt.github.io/portfolio/)
+## Experience
 
-<br/>
+<div align="center">
+<img src="assets/profile/journey.svg" alt="Four internships: AI engineering at Meight (2026); software development at OPTIMA CNC (2023); Erasmus+ full-stack web at Internet Web Solutions, Málaga (2023); industrial IT and hardware at OPTIMA CNC (2022)." width="100%"/>
+</div>
 
-## Technical Skills &amp; Architecture Stack
+## Skills
 
-<img src="assets/skills-matrix.svg" alt="Technical Skills across the 5 Core Categories" width="100%"/>
+| Area | What I use and what I am learning |
+| :--- | :--- |
+| **AI and data** | Python, SQL, PostgreSQL, pgvector, RAG architectures, embeddings, ETL pipelines, Power BI |
+| **Systems and ERP** | BPMN 2.0, OML / UML, process modeling, ERP foundations, requirements engineering, SAP (studying) |
+| **Backend and web** | FastAPI, React 19, TypeScript, REST APIs, PHP, MySQL, Streamlit |
+| **Tools** | Git and GitHub, Linux shell, Docker basics, Fusion 360, CNC interfaces |
+| **Also** | Java, C, C++ |
 
-<br/>
+## Education and honors
 
-## Education &amp; Honors
-
-- 🏅 **Medal of Excellence**, WorldSkills Portugal 2023 · Mobile Application Development (National level)
-- 🎓 **BSc in Computer Engineering**, Information Systems track · Instituto Superior de Engenharia de Coimbra (ISEC)
-- 🇪🇸 **Erasmus+ Internship**, Internet Web Solutions (Málaga, Spain) · Full-Stack Web Development (PHP &amp; MySQL)
-- ⚙️ **Industrial Internships**, OPTIMA CNC Equipment · CNC Software Development &amp; Industrial IT/Hardware
-
-<br/>
+- **Medal of Excellence**, WorldSkills Portugal 2023, Mobile Application Development (national level)
+- **BSc in Computer Engineering**, Information Systems track, Instituto Superior de Engenharia de Coimbra (ISEC)
+- **Technical diploma in IT Management and Systems Programming**, Escola Secundária Dr. Serafim Leite
 
 <details>
-<summary><strong>🇵🇹 Versão em Português</strong></summary>
+<summary><strong>Versão em português</strong></summary>
 <br>
 
-### Daniel Silva — Engenheiro Informático Júnior
-*“Da análise ao impacto.”*
+**Da programação aos agentes.** Sou engenheiro informático júnior, focado em IA, RAG e agentes. Estou em Aveiro e disponível para trabalhar.
 
-Concluí a Licenciatura em Engenharia Informática no ISEC (ramo de Sistemas de Informação), passei por 4 estágios profissionais — incluindo uma experiência internacional Erasmus+ em Espanha — e conquistei a **Medalha de Excelência** em Desenvolvimento de Aplicações Móveis no **WorldSkills Portugal 2023** (nível nacional).
+Licenciei-me em Engenharia Informática no ISEC (ramo de Sistemas de Informação), fiz 4 estágios, incluindo um Erasmus+ em Málaga, e recebi a **Medalha de Excelência** em Desenvolvimento de Aplicações Móveis no **WorldSkills Portugal 2023**. No estágio na Meight integrei a equipa de dados e trabalhei com pesquisa híbrida e embeddings. Tenho também fundamentos de ERP e modelação de processos.
 
-A minha experiência inicial em ambientes industriais com máquinas CNC ensinou-me o valor do rigor e do pensamento sistemático. Hoje foco essa disciplina em arquiteturas RAG, pipelines de dados, modelação analítica, modelação de processos de negócio (**BPMN / OML / fundações ERP**) e desenvolvimento backend robusto em Python. O meu estágio mais recente foi como **Engenheiro de IA na Meight**, integrado na equipa de dados em arquiteturas de Hybrid Search (`pgvector`, embeddings densos e esparsos) e ferramentas internas de onboarding operacional.
+Em 2027 quero começar um mestrado com foco em IA e aprender sistemas embebidos e Edge AI de raiz.
 
-Atualmente disponível para novos desafios em **Engenharia de Dados / IA**, **Sistemas de Informação &amp; Modelação de Processos (ERP / SAP)**, **Análise de Dados** ou **Backend Python Developer**.
+**Procuro funções em** engenharia de IA e dados, sistemas de informação e modelação de processos (ERP / SAP), análise de dados ou backend em Python.
 
 </details>
+
+<br/>
+
+<img src="assets/profile/footer.svg" alt="" width="100%"/>
